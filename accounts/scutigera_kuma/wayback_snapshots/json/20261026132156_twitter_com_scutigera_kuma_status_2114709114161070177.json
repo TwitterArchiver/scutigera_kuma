@@ -1,0 +1,452 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114673669054316544",
+        "3_2114673669054308352",
+        "3_2114673669058547712",
+        "3_2114673669033345024"
+      ],
+      "media_source_tweet_id": [
+        "2114673727715832083",
+        "2114673727715832083",
+        "2114673727715832083",
+        "2114673727715832083"
+      ]
+    },
+    "author_id": "1557839863151337473",
+    "conversation_id": "2114709114161070177",
+    "created_at": "2026-10-26T13:21:56.000Z",
+    "display_text_range": [
+      0,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T14:21:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114709114161070177"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "913368619333017600",
+          "start": 3,
+          "username": "Dobuu_2"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/mIAEYbd3R5",
+          "end": 50,
+          "expanded_url": "https://x.com/Dobuu_2/status/2114673727715832083/photo/1",
+          "media_key": "3_2114673669054316544",
+          "start": 27,
+          "url": "https://t.co/mIAEYbd3R5"
+        },
+        {
+          "display_url": "pic.x.com/mIAEYbd3R5",
+          "end": 50,
+          "expanded_url": "https://x.com/Dobuu_2/status/2114673727715832083/photo/1",
+          "media_key": "3_2114673669054308352",
+          "start": 27,
+          "url": "https://t.co/mIAEYbd3R5"
+        },
+        {
+          "display_url": "pic.x.com/mIAEYbd3R5",
+          "end": 50,
+          "expanded_url": "https://x.com/Dobuu_2/status/2114673727715832083/photo/1",
+          "media_key": "3_2114673669058547712",
+          "start": 27,
+          "url": "https://t.co/mIAEYbd3R5"
+        },
+        {
+          "display_url": "pic.x.com/mIAEYbd3R5",
+          "end": 50,
+          "expanded_url": "https://x.com/Dobuu_2/status/2114673727715832083/photo/1",
+          "media_key": "3_2114673669033345024",
+          "start": 27,
+          "url": "https://t.co/mIAEYbd3R5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114709114161070177",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2114673669054316544"
+      },
+      {
+        "media_key": "3_2114673669054308352"
+      },
+      {
+        "media_key": "3_2114673669058547712"
+      },
+      {
+        "media_key": "3_2114673669033345024"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 217
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114673727715832083",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Dobuu_2: だから、また痛いコトしよう https://t.co/mIAEYbd3R5"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2688,
+        "media_key": "3_2114673669054316544",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVjUf3vawAAfiah.jpg",
+        "width": 247
+      },
+      {
+        "height": 2688,
+        "media_key": "3_2114673669054308352",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVjUf3vaoAAoDof.jpg",
+        "width": 1449
+      },
+      {
+        "height": 2688,
+        "media_key": "3_2114673669058547712",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVjUf3wbUAAvjeq.jpg",
+        "width": 1494
+      },
+      {
+        "height": 2688,
+        "media_key": "3_2114673669033345024",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVjUf3qawAAhNbY.jpg",
+        "width": 155
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114673669054316544",
+            "3_2114673669054308352",
+            "3_2114673669058547712",
+            "3_2114673669033345024"
+          ],
+          "media_source_tweet_id": [
+            "2114673727715832083",
+            "2114673727715832083",
+            "2114673727715832083",
+            "2114673727715832083"
+          ]
+        },
+        "author_id": "1557839863151337473",
+        "conversation_id": "2114709114161070177",
+        "created_at": "2026-10-26T13:21:56.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T14:21:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114709114161070177"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "913368619333017600",
+              "start": 3,
+              "username": "Dobuu_2"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/mIAEYbd3R5",
+              "end": 50,
+              "expanded_url": "https://x.com/Dobuu_2/status/2114673727715832083/photo/1",
+              "media_key": "3_2114673669054316544",
+              "start": 27,
+              "url": "https://t.co/mIAEYbd3R5"
+            },
+            {
+              "display_url": "pic.x.com/mIAEYbd3R5",
+              "end": 50,
+              "expanded_url": "https://x.com/Dobuu_2/status/2114673727715832083/photo/1",
+              "media_key": "3_2114673669054308352",
+              "start": 27,
+              "url": "https://t.co/mIAEYbd3R5"
+            },
+            {
+              "display_url": "pic.x.com/mIAEYbd3R5",
+              "end": 50,
+              "expanded_url": "https://x.com/Dobuu_2/status/2114673727715832083/photo/1",
+              "media_key": "3_2114673669058547712",
+              "start": 27,
+              "url": "https://t.co/mIAEYbd3R5"
+            },
+            {
+              "display_url": "pic.x.com/mIAEYbd3R5",
+              "end": 50,
+              "expanded_url": "https://x.com/Dobuu_2/status/2114673727715832083/photo/1",
+              "media_key": "3_2114673669033345024",
+              "start": 27,
+              "url": "https://t.co/mIAEYbd3R5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114709114161070177",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2114673669054316544"
+          },
+          {
+            "media_key": "3_2114673669054308352"
+          },
+          {
+            "media_key": "3_2114673669058547712"
+          },
+          {
+            "media_key": "3_2114673669033345024"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 217
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114673727715832083",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Dobuu_2: だから、また痛いコトしよう https://t.co/mIAEYbd3R5"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114673669054316544",
+            "3_2114673669054308352",
+            "3_2114673669058547712",
+            "3_2114673669033345024"
+          ]
+        },
+        "author_id": "913368619333017600",
+        "conversation_id": "2114673727715832083",
+        "created_at": "2026-10-26T11:01:20.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T12:01:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114673727715832083"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/mIAEYbd3R5",
+              "end": 37,
+              "expanded_url": "https://x.com/Dobuu_2/status/2114673727715832083/photo/1",
+              "media_key": "3_2114673669054316544",
+              "start": 14,
+              "url": "https://t.co/mIAEYbd3R5"
+            },
+            {
+              "display_url": "pic.x.com/mIAEYbd3R5",
+              "end": 37,
+              "expanded_url": "https://x.com/Dobuu_2/status/2114673727715832083/photo/1",
+              "media_key": "3_2114673669054308352",
+              "start": 14,
+              "url": "https://t.co/mIAEYbd3R5"
+            },
+            {
+              "display_url": "pic.x.com/mIAEYbd3R5",
+              "end": 37,
+              "expanded_url": "https://x.com/Dobuu_2/status/2114673727715832083/photo/1",
+              "media_key": "3_2114673669058547712",
+              "start": 14,
+              "url": "https://t.co/mIAEYbd3R5"
+            },
+            {
+              "display_url": "pic.x.com/mIAEYbd3R5",
+              "end": 37,
+              "expanded_url": "https://x.com/Dobuu_2/status/2114673727715832083/photo/1",
+              "media_key": "3_2114673669033345024",
+              "start": 14,
+              "url": "https://t.co/mIAEYbd3R5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114673727715832083",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2114673669054316544"
+          },
+          {
+            "media_key": "3_2114673669054308352"
+          },
+          {
+            "media_key": "3_2114673669058547712"
+          },
+          {
+            "media_key": "3_2114673669033345024"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 213,
+          "impression_count": 25142,
+          "like_count": 2809,
+          "quote_count": 8,
+          "reply_count": 6,
+          "retweet_count": 217
+        },
+        "reply_settings": "everyone",
+        "text": "だから、また痛いコトしよう https://t.co/mIAEYbd3R5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-11T21:22:32.000Z",
+        "description": "kuma/♂/中文/日本语/お幸せに/网络喷子被骂你活该但是我对正常人很正常/",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/Fifthriver",
+                "end": 23,
+                "expanded_url": "https://t.me/Fifthriver",
+                "start": 0,
+                "url": "https://t.co/yr0vgGGBJt"
+              }
+            ]
+          }
+        },
+        "id": "1557839863151337473",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114709114161070177",
+        "name": "九真_クマ",
+        "pinned_tweet_id": "1961845811924566110",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1557839863151337473/1759211484",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078339908834615296/-YU2u3tu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4976,
+          "following_count": 3313,
+          "like_count": 33870,
+          "listed_count": 5,
+          "media_count": 484,
+          "tweet_count": 9304
+        },
+        "url": "https://t.co/yr0vgGGBJt",
+        "username": "scutigera_kuma",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-09-28T11:43:43.000Z",
+        "description": "イラストレーター✧︎ Works：Ado『ギラギラ』『エルフ』｜DUSTCELL『憂いの化け物』￤水槽『はやく夜へ』etc.￤🧠企業様、個人様問わずご連絡はこちらから💌▶︎ https://t.co/pySedkAQ1Z ￤ 無断転載、無断使用❌",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "cloud9pro.co.jp/contact",
+                "end": 110,
+                "expanded_url": "https://cloud9pro.co.jp/contact",
+                "start": 87,
+                "url": "https://t.co/pySedkAQ1Z"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/channel/UCpxMD…",
+                "end": 23,
+                "expanded_url": "https://youtube.com/channel/UCpxMDwiBXJNxDzHtcvmEQNw?si=lt9erLL7HmsHFiMt",
+                "start": 0,
+                "url": "https://t.co/DJHvu8DZwF"
+              }
+            ]
+          }
+        },
+        "id": "913368619333017600",
+        "is_identity_verified": false,
+        "location": "作品は「ハイライト」から🤍 ̖́-",
+        "most_recent_tweet_id": "2114708326097576107",
+        "name": "沼田ゾンビ⁉️✧︎",
+        "pinned_tweet_id": "2114673727715832083",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/913368619333017600/1747759496",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2018157086216265729/kW3urn0f_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 165071,
+          "following_count": 679,
+          "like_count": 21940,
+          "listed_count": 974,
+          "media_count": 865,
+          "tweet_count": 6294
+        },
+        "url": "https://t.co/DJHvu8DZwF",
+        "username": "Dobuu_2",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

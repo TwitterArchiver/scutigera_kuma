@@ -1,0 +1,289 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127919161242484736"
+      ],
+      "media_source_tweet_id": [
+        "2127919172898406796"
+      ]
+    },
+    "author_id": "1557839863151337473",
+    "conversation_id": "2128479134661976073",
+    "created_at": "2026-12-03T13:19:05.000Z",
+    "display_text_range": [
+      0,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T14:19:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128479134661976073"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1768959891878944768",
+          "start": 3,
+          "username": "AngelsMason_"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/foSvARbpcN",
+          "end": 41,
+          "expanded_url": "https://x.com/AngelsMason_/status/2127919172898406796/photo/1",
+          "media_key": "3_2127919161242484736",
+          "start": 18,
+          "url": "https://t.co/foSvARbpcN"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128479134661976073",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2127919161242484736"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 489
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127919172898406796",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @AngelsMason_: https://t.co/foSvARbpcN"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 704,
+        "media_key": "3_2127919161242484736",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYfjM_SbAAAWzKF.jpg",
+        "width": 1082
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127919161242484736"
+          ],
+          "media_source_tweet_id": [
+            "2127919172898406796"
+          ]
+        },
+        "author_id": "1557839863151337473",
+        "conversation_id": "2128479134661976073",
+        "created_at": "2026-12-03T13:19:05.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T14:19:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128479134661976073"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1768959891878944768",
+              "start": 3,
+              "username": "AngelsMason_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/foSvARbpcN",
+              "end": 41,
+              "expanded_url": "https://x.com/AngelsMason_/status/2127919172898406796/photo/1",
+              "media_key": "3_2127919161242484736",
+              "start": 18,
+              "url": "https://t.co/foSvARbpcN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128479134661976073",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2127919161242484736"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 489
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127919172898406796",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @AngelsMason_: https://t.co/foSvARbpcN"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127919161242484736"
+          ]
+        },
+        "author_id": "1768959891878944768",
+        "conversation_id": "2127919172898406796",
+        "created_at": "2026-12-02T00:14:00.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T01:14:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127919172898406796"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/foSvARbpcN",
+              "end": 23,
+              "expanded_url": "https://x.com/AngelsMason_/status/2127919172898406796/photo/1",
+              "media_key": "3_2127919161242484736",
+              "start": 0,
+              "url": "https://t.co/foSvARbpcN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127919172898406796",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2127919161242484736"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 318,
+          "impression_count": 26906,
+          "like_count": 3429,
+          "quote_count": 7,
+          "reply_count": 0,
+          "retweet_count": 489
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/foSvARbpcN"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-11T21:22:32.000Z",
+        "description": "kuma/♂/中文/日本语/お幸せに/网络喷子被骂你活该但是我对正常人很正常/",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/Fifthriver",
+                "end": 23,
+                "expanded_url": "https://t.me/Fifthriver",
+                "start": 0,
+                "url": "https://t.co/yr0vgGGBJt"
+              }
+            ]
+          }
+        },
+        "id": "1557839863151337473",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128479134661976073",
+        "name": "九真_クマ",
+        "pinned_tweet_id": "1961845811924566110",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1557839863151337473/1759211484",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078339908834615296/-YU2u3tu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4948,
+          "following_count": 3288,
+          "like_count": 33880,
+          "listed_count": 5,
+          "media_count": 491,
+          "tweet_count": 9338
+        },
+        "url": "https://t.co/yr0vgGGBJt",
+        "username": "scutigera_kuma",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T11:18:14.000Z",
+        "description": "殺戮の天使🪽&🌹❤🐈‍⬛···⚖️🧬🎀 /올캐러!✨(ㅁᴗᗜᛝ)\n🚫Please do not use my artwork for any purpose without permission.",
+        "id": "1768959891878944768",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128420706136506817",
+        "name": "밤🌰",
+        "pinned_tweet_id": "2126210331546726592",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768959891878944768/1795078773",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124866418667872256/ZClOq4kX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4345,
+          "following_count": 95,
+          "like_count": 7687,
+          "listed_count": 8,
+          "media_count": 790,
+          "tweet_count": 4286
+        },
+        "url": "",
+        "username": "AngelsMason_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,245 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1557839863151337473",
+    "conversation_id": "2109297880074956932",
+    "created_at": "2026-10-11T14:59:38.000Z",
+    "display_text_range": [
+      0,
+      127
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T15:59:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109297880074956932"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1435254645706792968",
+          "start": 3,
+          "username": "kid_sppinarl"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109297880074956932",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1234
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108990799740616779",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kid_sppinarl: ̷̢͓̰̬̹̟̩̰̫̬̬̪̘̗̫̓͑͛̓̔͌̍̓̽̕̕̕̕̚̚̚̚̚̚̚̚̚̚̚̚͝͝͝ T̸̛̥̩̱̰̞̫̪̠̗̬̓̓̓̍͑̔̍͛̚̚̕̕̕̕̚̚̚̚̚̚ ̷̨̢̛̰̫̬̩̹̖̪̗̓̍͑͛̓̽̕̕̚̚̚̚̚̚̚̚̚…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2047,
+        "media_key": "3_2108990788281708544",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUSj8rIaMAAUZAY.jpg",
+        "width": 1424
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1557839863151337473",
+        "conversation_id": "2109297880074956932",
+        "created_at": "2026-10-11T14:59:38.000Z",
+        "display_text_range": [
+          0,
+          127
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T15:59:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109297880074956932"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1435254645706792968",
+              "start": 3,
+              "username": "kid_sppinarl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109297880074956932",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1234
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108990799740616779",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kid_sppinarl: ̷̢͓̰̬̹̟̩̰̫̬̬̪̘̗̫̓͑͛̓̔͌̍̓̽̕̕̕̕̚̚̚̚̚̚̚̚̚̚̚̚͝͝͝ T̸̛̥̩̱̰̞̫̪̠̗̬̓̓̓̍͑̔̍͛̚̚̕̕̕̕̚̚̚̚̚̚ ̷̨̢̛̰̫̬̩̹̖̪̗̓̍͑͛̓̽̕̕̚̚̚̚̚̚̚̚̚…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108990788281708544"
+          ]
+        },
+        "author_id": "1435254645706792968",
+        "conversation_id": "2108990799740616779",
+        "created_at": "2026-10-10T18:39:24.000Z",
+        "display_text_range": [
+          0,
+          204
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T19:39:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108990799740616779"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/yX3lJih5yg",
+              "end": 228,
+              "expanded_url": "https://x.com/kid_sppinarl/status/2108990799740616779/photo/1",
+              "media_key": "3_2108990788281708544",
+              "start": 205,
+              "url": "https://t.co/yX3lJih5yg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108990799740616779",
+        "lang": "und",
+        "media_metadata": [
+          {
+            "media_key": "3_2108990788281708544"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 619,
+          "impression_count": 53711,
+          "like_count": 8576,
+          "quote_count": 6,
+          "reply_count": 9,
+          "retweet_count": 1234
+        },
+        "reply_settings": "everyone",
+        "text": "̷̢͓̰̬̹̟̩̰̫̬̬̪̘̗̫̓͑͛̓̔͌̍̓̽̕̕̕̕̚̚̚̚̚̚̚̚̚̚̚̚͝͝͝ T̸̛̥̩̱̰̞̫̪̠̗̬̓̓̓̍͑̔̍͛̚̚̕̕̕̕̚̚̚̚̚̚ ̷̨̢̛̰̫̬̩̹̖̪̗̓̍͑͛̓̽̕̕̚̚̚̚̚̚̚̚̚ ̸̢̡̨̛̤̤̥̰̹̙̗̫̬̓̍̍͑͛̽͝͝͝͝͝ ̷̸̶̴̢\n̷̢͓̰̬̹̟̩̰̫̬̬̪̘̗̫̓͑͛̓̔͌̍̓̽̕̕̕̕̚̚̚̚̚̚̚̚̚̚̚̚̚̚̚̚̚̚̚̚̚̚̚̚̚̚̚̚̚̚̚͝͝͝ https://t.co/yX3lJih5yg"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-11T21:22:32.000Z",
+        "description": "kuma/♂/中文/日本语/お幸せに/网络喷子被骂你活该但是我对正常人很正常/",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/Fifthriver",
+                "end": 23,
+                "expanded_url": "https://t.me/Fifthriver",
+                "start": 0,
+                "url": "https://t.co/yr0vgGGBJt"
+              }
+            ]
+          }
+        },
+        "id": "1557839863151337473",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109297880074956932",
+        "name": "九真_クマ",
+        "pinned_tweet_id": "1961845811924566110",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1557839863151337473/1759211484",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078339908834615296/-YU2u3tu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4964,
+          "following_count": 3295,
+          "like_count": 33849,
+          "listed_count": 5,
+          "media_count": 483,
+          "tweet_count": 9263
+        },
+        "url": "https://t.co/yr0vgGGBJt",
+        "username": "scutigera_kuma",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-09-07T14:52:54.000Z",
+        "description": "雜多\nlol-💣All🔁❌主要-💣✨\npjsk-❄️All🔁❌\n    左右絕對固定 相手不固定\n       家1攻到底",
+        "id": "1435254645706792968",
+        "is_identity_verified": false,
+        "location": "Taiwan ",
+        "most_recent_tweet_id": "2109272473711575218",
+        "name": "嵐喵（ Kat)可悲同仁女",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1435254645706792968/1782803538",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2067594804314398720/EiJ05a4R_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 31525,
+          "following_count": 866,
+          "like_count": 95337,
+          "listed_count": 87,
+          "media_count": 2220,
+          "tweet_count": 16100
+        },
+        "url": "",
+        "username": "kid_sppinarl",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

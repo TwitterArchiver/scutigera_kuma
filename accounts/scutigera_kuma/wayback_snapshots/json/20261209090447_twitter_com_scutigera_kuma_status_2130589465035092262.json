@@ -1,0 +1,218 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1557839863151337473",
+    "conversation_id": "2130377667849666711",
+    "created_at": "2026-12-09T09:04:47.000Z",
+    "display_text_range": [
+      13,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T10:04:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130589465035092262"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2103453819111927808",
+          "start": 0,
+          "username": "TORI_031001"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130589465035092262",
+    "in_reply_to_user_id": "2103453819111927808",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130377667849666711",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@TORI_031001 纯阿片鬼"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1557839863151337473",
+        "conversation_id": "2130377667849666711",
+        "created_at": "2026-12-09T09:04:47.000Z",
+        "display_text_range": [
+          13,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T10:04:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130589465035092262"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2103453819111927808",
+              "start": 0,
+              "username": "TORI_031001"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130589465035092262",
+        "in_reply_to_user_id": "2103453819111927808",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130377667849666711",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@TORI_031001 纯阿片鬼"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2103453819111927808",
+        "conversation_id": "2130377667849666711",
+        "created_at": "2026-12-08T19:03:11.000Z",
+        "display_text_range": [
+          0,
+          102
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T20:03:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130377667849666711"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2130377667849666711",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 591,
+          "like_count": 13,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我當前的物質圖鑒譜——\n尼古丁；酒精；檳榔堿；DPT；LSD；THC；哌甲酯；曲馬多；雙氫可待因；苯乙胺；巴氯芬；可待因；阿片粉；氯胺酮；罌粟原漿；右美沙芬；普瑞巴林；苯二氮卓；唑吡坦；依托咪酯；丙泊酚；"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-11T21:22:32.000Z",
+        "description": "kuma/♂/中文/日本语/お幸せに/网络喷子被骂你活该但是我对正常人很正常/",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/Fifthriver",
+                "end": 23,
+                "expanded_url": "https://t.me/Fifthriver",
+                "start": 0,
+                "url": "https://t.co/yr0vgGGBJt"
+              }
+            ]
+          }
+        },
+        "id": "1557839863151337473",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130589465035092262",
+        "name": "クマ",
+        "pinned_tweet_id": "1961845811924566110",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1557839863151337473/1759211484",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130562839521976321/vF4WSdeV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4982,
+          "following_count": 3297,
+          "like_count": 33895,
+          "listed_count": 5,
+          "media_count": 492,
+          "tweet_count": 9350
+        },
+        "url": "https://t.co/yr0vgGGBJt",
+        "username": "scutigera_kuma",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-25T11:58:37.000Z",
+        "description": "東アジア躁革命委員會：解構愛與革命，重塑家與自由。一切令你傷痛的不允的自由這一刻會得到實現。",
+        "id": "2103453819111927808",
+        "is_identity_verified": false,
+        "location": "東京二相革命支部",
+        "most_recent_tweet_id": "2130579460315308301",
+        "name": "TORI酉鳥",
+        "pinned_tweet_id": "2119778096031351049",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2103453819111927808/1794466560",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120419128121098240/MHXpvlUg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 224,
+          "following_count": 184,
+          "like_count": 3789,
+          "listed_count": 0,
+          "media_count": 71,
+          "tweet_count": 540
+        },
+        "url": "",
+        "username": "TORI_031001",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

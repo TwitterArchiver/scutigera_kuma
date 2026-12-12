@@ -1,0 +1,463 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1557839863151337473",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "839543165002506240",
+          "name": "Anime"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "839543165002506240",
+          "name": "Anime"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1297951101136732160",
+          "name": "Animation & comics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1299365067415154689",
+          "name": "Animation news"
+        }
+      }
+    ],
+    "conversation_id": "2121551127665893412",
+    "created_at": "2026-11-14T10:29:40.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T11:29:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121551127665893412"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 51,
+          "start": 40,
+          "tag": "魔法少女にあこがれて"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1670807986418098181",
+          "start": 3,
+          "username": "mahoako_anime"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121551127665893412",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4603
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121529066939674991",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @mahoako_anime: ✨皆さんお待たせしましたぁ…♡✨\n\n━━━#魔法少女にあこがれて━━━\n　　  ✨TVアニメSeason2✨\n　 ✨2⃣0⃣2⃣7⃣年放送決定✨\n✨ウルトラティザービジュアル公開✨\n　 ✨放送時期暴露動画公開✨\n━━━━━━━━━━━━━━…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1200,
+        "media_key": "3_2121199680663236608",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXAD3veasAAmocP.jpg",
+        "width": 848
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1557839863151337473",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "839543165002506240",
+              "name": "Anime"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839543165002506240",
+              "name": "Anime"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1297951101136732160",
+              "name": "Animation & comics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1299365067415154689",
+              "name": "Animation news"
+            }
+          }
+        ],
+        "conversation_id": "2121551127665893412",
+        "created_at": "2026-11-14T10:29:40.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T11:29:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121551127665893412"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 51,
+              "start": 40,
+              "tag": "魔法少女にあこがれて"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1670807986418098181",
+              "start": 3,
+              "username": "mahoako_anime"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121551127665893412",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4603
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121529066939674991",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @mahoako_anime: ✨皆さんお待たせしましたぁ…♡✨\n\n━━━#魔法少女にあこがれて━━━\n　　  ✨TVアニメSeason2✨\n　 ✨2⃣0⃣2⃣7⃣年放送決定✨\n✨ウルトラティザービジュアル公開✨\n　 ✨放送時期暴露動画公開✨\n━━━━━━━━━━━━━━…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121199680663236608"
+          ]
+        },
+        "author_id": "1670807986418098181",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "839543165002506240",
+              "name": "Anime"
+            }
+          }
+        ],
+        "conversation_id": "2121529066939674991",
+        "created_at": "2026-11-14T09:02:00.000Z",
+        "display_text_range": [
+          0,
+          168
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T10:02:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121529066939674991"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 32,
+              "start": 21,
+              "tag": "魔法少女にあこがれて"
+            },
+            {
+              "end": 168,
+              "start": 160,
+              "tag": "まほあこアニメ"
+            }
+          ],
+          "urls": [
+            {
+              "description": "心優しい内気な少女がサディスティックに大変身!!?サディスティック悪の組織コメディTVアニメ「魔法少女にあこがれて」本日11月14...",
+              "display_url": "youtube.com/watch?v=kjc0IA…",
+              "end": 159,
+              "expanded_url": "https://www.youtube.com/watch?v=kjc0IAeeRc0",
+              "images": [
+                {
+                  "height": 720,
+                  "url": "https://pbs.twimg.com/news_img/2121256777551327232/4G8fWjxo?format=jpg&name=orig",
+                  "width": 1280
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2121256777551327232/4G8fWjxo?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 136,
+              "status": 200,
+              "title": "【魔法少女にあこがれて】まほあこHB動画【マジアベーゼ生誕祭記念】",
+              "unwound_url": "https://www.youtube.com/watch?v=kjc0IAeeRc0",
+              "url": "https://t.co/6UfArwqFl1"
+            },
+            {
+              "display_url": "pic.x.com/H1baC7Utqr",
+              "end": 192,
+              "expanded_url": "https://x.com/mahoako_anime/status/2121529066939674991/photo/1",
+              "media_key": "3_2121199680663236608",
+              "start": 169,
+              "url": "https://t.co/H1baC7Utqr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121529066939674991",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2121199680663236608"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1003,
+          "impression_count": 249360,
+          "like_count": 11379,
+          "quote_count": 714,
+          "reply_count": 116,
+          "retweet_count": 4603
+        },
+        "reply_settings": "everyone",
+        "text": "✨皆さんお待たせしましたぁ…♡✨\n\n━━━#魔法少女にあこがれて━━━\n　　  ✨TVアニメSeason2✨\n　 ✨2⃣0⃣2⃣7⃣年放送決定✨\n✨ウルトラティザービジュアル公開✨\n　 ✨放送時期暴露動画公開✨\n━━━━━━━━━━━━━━━━━\n\n▼放送時期暴露動画▼\nhttps://t.co/6UfArwqFl1\n#まほあこアニメ https://t.co/H1baC7Utqr"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-11T21:22:32.000Z",
+        "description": "kuma/♂/中文/日本语/お幸せに/网络喷子被骂你活该但是我对正常人很正常/",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/Fifthriver",
+                "end": 23,
+                "expanded_url": "https://t.me/Fifthriver",
+                "start": 0,
+                "url": "https://t.co/yr0vgGGBJt"
+              }
+            ]
+          }
+        },
+        "id": "1557839863151337473",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121551127665893412",
+        "name": "九真_クマ",
+        "pinned_tweet_id": "1961845811924566110",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1557839863151337473/1759211484",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078339908834615296/-YU2u3tu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4980,
+          "following_count": 3308,
+          "like_count": 33873,
+          "listed_count": 5,
+          "media_count": 487,
+          "tweet_count": 9322
+        },
+        "url": "https://t.co/yr0vgGGBJt",
+        "username": "scutigera_kuma",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-19T14:58:35.000Z",
+        "description": "『心優しい内気な少女がサディスティックに大変身！』サディスティック悪の組織コメディ作品 TVアニメ「魔法少女にあこがれて」第2期制作決定✨▷推奨タグ #まほあこアニメ #まほあこ",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 83,
+                "start": 75,
+                "tag": "まほあこアニメ"
+              },
+              {
+                "end": 89,
+                "start": 84,
+                "tag": "まほあこ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "mahoako-anime.com",
+                "end": 23,
+                "expanded_url": "https://mahoako-anime.com",
+                "start": 0,
+                "url": "https://t.co/Rxa6GaRHDH"
+              }
+            ]
+          }
+        },
+        "id": "1670807986418098181",
+        "is_identity_verified": false,
+        "location": "ナハトベース",
+        "most_recent_tweet_id": "2121541582776312300",
+        "name": "TVアニメ「魔法少女にあこがれて」公式",
+        "pinned_tweet_id": "2121529066939674991",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1670807986418098181/1728456428",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1733059825595289600/b6o62nG4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 145520,
+          "following_count": 21,
+          "like_count": 1,
+          "listed_count": 513,
+          "media_count": 864,
+          "tweet_count": 921
+        },
+        "url": "https://t.co/Rxa6GaRHDH",
+        "username": "mahoako_anime",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
